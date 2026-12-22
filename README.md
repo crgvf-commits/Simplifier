@@ -1,4 +1,4 @@
-# SimpleCTI V2 · Reproducibility of the 40-case experiment
+# Simplefier 
 
 This experiment examined how to adapt a cyber threat intelligence (CTI) message for four audiences while preserving the meaning and factual content of the source. The same **40 cases** were evaluated for each of four audience profiles (strategic, operational, tactical, and technical), for a total of **160 messages**.
 
