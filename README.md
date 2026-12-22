@@ -1,14 +1,16 @@
-# Simplefier
+# SimpleCTI V2 · Reproducibility of the 40-case experiment
 
 This experiment examined how to adapt a cyber threat intelligence (CTI) message for four audiences while preserving the meaning and factual content of the source. The same **40 cases** were evaluated for each of four audience profiles (strategic, operational, tactical, and technical), for a total of **160 messages**.
 
 | Directory | Contents |
 |---|---|
-| [01_Entradas](01_Entradas/) | [40 source messages](01_Entradas/Mensagens_originais.csv), bilingual glossary, vector index, and lexical keys |
-| [02_Metodo](02_Metodo/) | [Parameters](02_Metodo/Parametros.json), [research code](02_Metodo/simplecti/), and [evaluation instruments](02_Metodo/Avaliacao/) |
-| [03_Resultados](03_Resultados/) | [Evaluated messages](03_Resultados/Mensagens.csv), [retrieved concepts](03_Resultados/Conceitos.csv), [responses by evaluator](03_Resultados/Avaliacoes.csv), and [individual case records](03_Resultados/Registros_por_caso/) |
+| [01_Inputs](01_Inputs/) | [40 source messages](01_Inputs/Source_Messages.csv), bilingual glossary, vector index, and lexical keys |
+| [02_Method](02_Method/) | [Parameters](02_Method/Parameters.json), [research code](02_Method/simplecti/), and [evaluation instruments](02_Method/Evaluation/) |
+| [03_Results](03_Results/) | [Evaluated messages](03_Results/Messages.csv), [retrieved concepts](03_Results/Concepts.csv), [responses by evaluator](03_Results/Evaluations.csv), and [individual case records](03_Results/Case_Records/) |
 
-Each case has an identifier from C01 to C40 that links the source CVE to its results. The CSV files use UTF-8 encoding and commas as delimiters. C26 and C38 have distinct CVE identifiers but identical descriptions. The study retained both as separate units of analysis.
+Each case has an identifier from C01 to C40 that links the source CVE to its results. The packaged CSV files use UTF-8 encoding and commas as delimiters. C26 and C38 have distinct CVE identifiers but identical descriptions. The study retained both as separate units of analysis.
+
+The repository uses English for documentation, code, field names, and evaluation instruments. The [bilingual glossary](01_Inputs/Glossary/) retains the original English and Brazilian Portuguese entries, lexical keys, and source metadata. The indexed text must match the stored vectors and text hashes.
 
 ## Methods
 
@@ -20,21 +22,21 @@ Each case has an identifier from C01 to C40 that links the source CVE to its res
 
 ## Code and experimental settings
 
-The code includes the retrieval routines and the processing routines for each audience profile. The integration code in [experimento.py](02_Metodo/simplecti/experimento.py) was reorganized to separate the experimental procedures from the infrastructure used in the original runs. The preprocessing function takes a case identifier, the source message, and an inference session. The generation function takes the shared preprocessing output, the audience profile, and the inference session. The internal profile names are `strategic`, `operational`, `tactical`, and `technical`.
+The code includes the retrieval routines and the processing routines for each audience profile. The integration code in [experiment.py](02_Method/simplecti/experiment.py) was reorganized to separate the experimental procedures from the infrastructure used in the original runs. The `prepare` function takes a case identifier, the source message, and an inference session. The `generate` function takes the shared preprocessing output, the audience profile, and the inference session. The internal profile names are `strategic`, `operational`, `tactical`, and `technical`.
 
-The original runs used Python, NumPy, `jsonschema`, `requests`, Ollama 0.40.21, `embeddinggemma:300m`, and `qwen3.8:27b`. The generation model used a temperature of 0, a random seed of 42, a context window of 32,768 tokens, and a maximum output length of 8,192 tokens. The parameter file records the full model identifiers. The package does not include model weights. Researchers may choose their own computing environment. New inference runs may yield different outputs.
+The original runs used Python, NumPy, `jsonschema`, `requests`, Ollama 0.40.21, `embeddinggemma:300m`, and `qwen3.8:27b`. The generation model used a temperature of 0, a random seed of 42, a context window of 32,768 tokens, and a maximum output length of 8,192 tokens. The [parameter file](02_Method/Parameters.json) records the full model identifiers. The package does not include model weights. Researchers may choose their own computing environment. New inference runs may yield different outputs.
 
 ## Evaluation and interpretation
 
-Claude and Gemini each received ten evaluation forms with four cases per form. The original message served as the reference. The five dimensions were preservation of meaning (`P`), information fidelity (`F`), interpretability (`I`), communicative sufficiency (`S`), and suitability for the audience’s level of understanding (`A`).
+Claude and Gemini each received ten evaluation forms with four cases per form. The [form](02_Method/Evaluation/Evaluation_Form.json), [five-dimensional evaluation instructions](02_Method/Evaluation/Five_Dimensions.txt), and [strategic comparison instructions](02_Method/Evaluation/Strategic_Comparison.txt) are English translations of the Portuguese instruments used in the study. The original message served as the reference. The five dimensions were preservation of meaning (`P`), information fidelity (`F`), interpretability (`I`), communicative sufficiency (`S`), and suitability for the audience’s level of understanding (`A`).
 
-The data retain the original response codes `C` (agree), `N` (neither agree nor disagree), and `D` (disagree). For a given audience profile, evaluator, and dimension, the favorable response rate is the number of `C` responses divided by the total number of responses in the selected subset.
+The [evaluation table](03_Results/Evaluations.csv) retains the original response codes `C` (agree), `N` (neither agree nor disagree), and `D` (disagree). For a given audience profile, evaluator, and dimension, the favorable response rate is the number of `C` responses divided by the total number of responses in the selected subset.
 
-The messages table contains **all 160 evaluated messages**. The `grupo` column distinguishes the **156 messages in the main analysis** from the **four controls**. In the strategic profile, R5.8 left C07, C12, C34, and C40 under review. The evaluators received the R5.5 versions of these four messages as controls. The main analysis therefore includes **36 strategic cases from R5.8** and **40 cases from R4 for each of the other three profiles**.
+The [messages table](03_Results/Messages.csv) contains **all 160 evaluated messages**. The `group` column distinguishes the **156 messages in the main analysis** from the **four controls**. In the strategic profile, R5.8 left C07, C12, C34, and C40 under review. The evaluators received the R5.5 versions of these four messages as controls. The main analysis therefore includes **36 strategic cases from R5.8** and **40 cases from R4 for each of the other three profiles**.
 
 For C19, the strategic selection was reconstructed from 12 stored responses after exact duplicates were removed from four evidence lists. For C30, no concepts were confirmed, so the selection rule retained the original message. The raw processing record still lists the case as pending, while the final table records the decision to retain the original under this rule.
 
-The [strategic comparison](03_Resultados/Comparacao_estrategica.csv) assessed the two statements from the article separately. Q1 measures whether the simplified message is easier to understand than the original. Q2 measures whether it preserves the original meaning. Messages identical to the source received `N` for Q1. Direct preference was recorded separately. The [human ratings](03_Resultados/Referencia_artigo.csv) apply only to the GPT-4o outputs evaluated in the article. The available records do not specify the exact versions of Claude and Gemini.
+The [strategic comparison](03_Results/Strategic_Comparison.csv) assessed the two statements from the article separately. Q1 measures whether the simplified message is easier to understand than the original. Q2 measures whether it preserves the original meaning. Messages identical to the source received `N` for Q1. Direct preference was recorded separately. The [human ratings](03_Results/Article_Reference.csv) apply only to the GPT-4o outputs evaluated in the article. The available records do not specify the exact versions of Claude and Gemini.
 
 ## Corpus and baseline reference
 
