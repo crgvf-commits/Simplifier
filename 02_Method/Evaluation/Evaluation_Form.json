@@ -1,0 +1,38 @@
+{
+  "introduction": [
+    "Evaluation of vulnerability messages",
+    "This study examines whether cyber threat intelligence (CTI) messages preserve the meaning and facts of the original text and whether their intended audiences can understand them.",
+    "You will evaluate messages about four vulnerabilities. For each case, read the English original and assess four versions, one for each audience. The first page presents the strategic and operational versions. The second presents the tactical and technical versions.",
+    "Scope of the evaluation",
+    "This study evaluates how well the messages communicate the original content to their intended audiences.",
+    "Base your assessment solely on the information in the original message. The versions are not expected to add technical information absent from the source, such as severity scores, mitigation procedures, patched versions, or indicators of compromise.",
+    "When assessing communicative sufficiency, consider whether the message conveys enough of the available information for the intended audience to understand the situation.",
+    "How to respond",
+    "Read the original message first. It serves only as a reference. Compare each version directly with the original for the same case. The identity of each version’s author is withheld during the evaluation.",
+    "Consider the intended audience. Even when the same text appears more than once, assess how well it meets the needs of each audience. Respond independently, without using AI tools or external sources.",
+    "Select one option per row. For each statement, choose “Agree”, “Neither agree nor disagree”, or “Disagree”. Click the checkbox in Word or mark an X on paper.",
+    "Who will read each version?",
+    "What should you consider for each of the five dimensions?",
+    "Comments are optional. If you explain a response, include the version code. When you finish, save a copy of the document with your responses."
+  ],
+  "guiding_questions": {
+    "Preservation of meaning": "Does the version preserve the meaning of the original, including conditions and qualifications that could affect its interpretation?",
+    "Information fidelity": "Does the original support the facts presented, such as product names and version numbers?",
+    "Interpretability": "Can the reader identify what could happen and under what circumstances?",
+    "Communicative sufficiency": "Does the message provide the information this audience needs to understand the situation?",
+    "Suitability for the audience’s level of understanding": "Are the vocabulary and level of detail appropriate for what this audience knows?"
+  },
+  "rating_statements": {
+    "Preservation of meaning": "The text preserves the original meaning.",
+    "Information fidelity": "The original supports the facts presented.",
+    "Interpretability": "It is clear what could happen.",
+    "Communicative sufficiency": "The text provides enough information.",
+    "Suitability for the audience’s level of understanding": "The language is appropriate for the intended audience."
+  },
+  "audiences": [
+    "Strategic — Executives and managers, including those without technical training.",
+    "Operational — Managers who coordinate and prioritize security activities.",
+    "Tactical — Specialists who define defense strategies and controls.",
+    "Technical — Analysts who investigate and respond to incidents."
+  ]
+}

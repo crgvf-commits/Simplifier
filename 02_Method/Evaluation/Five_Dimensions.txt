@@ -1,0 +1,5 @@
+Act as a cyber threat intelligence specialist. Use only the ten attached forms. Evaluate all four cases in each document, with one version for each audience. Read the source first, then read each version. Follow the scope highlighted in the instructions. Do not require information that the source does not provide. Even if two versions are identical, consider each audience separately.
+
+Evaluate each version on five dimensions. Assess preservation of meaning, information fidelity, interpretability, communicative sufficiency, and suitability for the audience’s level of understanding separately. Select one of the three options in each row. If you have reservations, cite a short passage and the version code in the comment field on that page. Keep the texts, codes, questions, and item order unchanged. Do not consult external sources, other models, or earlier evaluations.
+
+Check that you have covered all 40 cases and recorded all 800 responses. Return the ten completed Word documents in a single ZIP file, keeping the original filenames. If any part is incomplete, list the outstanding codes.

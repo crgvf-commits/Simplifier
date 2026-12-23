@@ -1,0 +1,46 @@
+{
+  "generation_model": "qwen3.8:27b",
+  "generation_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "embedding_model": "embeddinggemma:300m",
+  "embedding_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 8192
+  },
+  "k": 5,
+  "reference_batch_max": 20,
+  "threshold_percent": 70,
+  "profiles": [
+    "strategic",
+    "operational",
+    "tactical",
+    "technical"
+  ],
+  "evidence_protocol": "E07R1_literal_catalogue",
+  "critical_gate": "E07_inventory; exact_identity_for_original_fallback",
+  "max_targeted_repair_stages": 1,
+  "ollama": "0.40.21",
+  "input_language": "en-US",
+  "output_language": "en-US",
+  "versions": {
+    "strategic": "R5.8",
+    "operational": "R4",
+    "tactical": "R4",
+    "technical": "R4"
+  },
+  "strategic_pilot": [
+    "C09",
+    "C16",
+    "C26",
+    "C29",
+    "C31"
+  ],
+  "strategic_controls_R55": [
+    "C07",
+    "C12",
+    "C34",
+    "C40"
+  ]
+}
