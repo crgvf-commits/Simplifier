@@ -1,0 +1,921 @@
+{
+  "concepts": {
+    "CTI-C0001": {
+      "candidate": {
+        "bilingual_issues": [],
+        "concept_id": "CTI-C0001",
+        "records": {
+          "en-US": {
+            "AA": [
+              "Credential and session abuse in logs",
+              "CONTEXT: Use ABAC in triage, investigation and detection tuning, focusing on how attributes influence credential and session abuse."
+            ],
+            "AB": [
+              "Do not interpret 'credential abuse' as only password theft, ignoring the context of attributes and sessions.",
+              "Avoid generalizing detection to all logs, without focusing on attribute patterns relevant to the investigation."
+            ],
+            "S": [
+              "Access",
+              "control",
+              "based",
+              "attributes",
+              "user",
+              "resource",
+              "context"
+            ],
+            "T": [
+              "Access control",
+              "based on attributes",
+              "attributes of the user",
+              "the resource",
+              "the context"
+            ],
+            "U": [
+              "Permission by attribute",
+              "CONTEXT: Recognize the term in reports and briefings, focusing on who accesses what and the risk of improper access, without technical detail."
+            ],
+            "V": [
+              "Do not replace 'permission by attribute' with specific implementation terms without context.",
+              "Avoid assuming control is based solely on identity, ignoring resource and context attributes."
+            ],
+            "W": [
+              "Governance of access and privileges",
+              "CONTEXT: Use to prioritize and coordinate teams, understanding the permission by attribute mechanism to report to leadership."
+            ],
+            "X": [
+              "Do not simplify governance to just 'user control', omitting the dimension of resource and context attributes.",
+              "Avoid confusing the prioritization function with the technical configuration of controls."
+            ],
+            "Y": [
+              "Design and configuration of access control",
+              "CONTEXT: Master ABAC to design defences, configure controls and adjust policies against current TTPs."
+            ],
+            "Z": [
+              "Do not reduce technical mastery to just 'firewall configuration', ignoring the dynamic attribute logic.",
+              "Avoid assuming policies are static, when the definition implies adjustment against TTPs."
+            ],
+            "pending": []
+          },
+          "pt-BR": {
+            "AA": [
+              "Abuso de credenciais e sessões nos logs",
+              "CONTEXTO: Usar ABAC em triagem, investigação e ajuste de detecções, focando em como atributos influenciam o abuso de credenciais e sessões."
+            ],
+            "AB": [
+              "Não interpretar 'abuso de credenciais' como apenas roubo de senha, ignorando o contexto de atributos e sessões.",
+              "Evitar generalizar a detecção para todos os logs, sem focar nos padrões de atributos relevantes para a investigação."
+            ],
+            "S": [
+              "Controle",
+              "acesso",
+              "baseado",
+              "atributos",
+              "usuário",
+              "recurso",
+              "contexto"
+            ],
+            "T": [
+              "Controle de acesso",
+              "baseado em atributos",
+              "atributos do usuário",
+              "do recurso",
+              "do contexto"
+            ],
+            "U": [
+              "Permissão por atributo",
+              "CONTEXTO: Reconhecer o termo em relatórios e briefings, focando em quem acessa o quê e o risco de acesso indevido, sem detalhe técnico."
+            ],
+            "V": [
+              "Não substituir 'permissão por atributo' por termos técnicos específicos de implementação sem contexto.",
+              "Evitar assumir que o controle é baseado apenas em identidade, ignorando os atributos de recurso e contexto."
+            ],
+            "W": [
+              "Governança de acessos e privilégios",
+              "CONTEXTO: Usar para priorizar e coordenar equipes, entendendo o mecanismo de permissão por atributo para reportar à direção."
+            ],
+            "X": [
+              "Não simplificar a governança a apenas 'controle de usuários', omitindo a dimensão de atributos de recurso e contexto.",
+              "Evitar confundir a função de priorização com a configuração técnica dos controles."
+            ],
+            "Y": [
+              "Desenho e configuração do controle de acesso",
+              "CONTEXTO: Dominar ABAC para desenhar defesas, configurar controles e ajustar políticas frente às TTPs atuais."
+            ],
+            "Z": [
+              "Não reduzir o domínio técnico a apenas 'configuração de firewall', ignorando a lógica de atributos dinâmicos.",
+              "Evitar assumir que as políticas são estáticas, quando a definição implica ajuste frente a TTPs."
+            ],
+            "pending": []
+          }
+        }
+      },
+      "evidence": {
+        "candidate.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0001/20261205T021032995188Z/candidate.json",
+          "sha256": "4a4004c7cec1f81dee2069b751bff15d8ecddc8f021fb7149c76378c255ae932"
+        },
+        "raw_response.txt": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0001/20261205T021032995188Z/raw_response.txt",
+          "sha256": "1d20f50cb84d2f91a9d8cb6e4158e4e41626d784fd5989119eff3da228c7e12e"
+        },
+        "request.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0001/20261205T021032995188Z/request.json",
+          "sha256": "92d891b095a87686bcc79647541c1e7d224e794fda26daffe67a3fb93adf6c8e"
+        },
+        "result.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0001/20261205T021032995188Z/result.json",
+          "sha256": "35b1bec968ff827f42ddd5bf3b300d5a87a821b011fe4db99ab3c68b8fa9c664"
+        }
+      },
+      "status": "experimental_only_not_semantically_certified"
+    },
+    "CTI-C0441": {
+      "candidate": {
+        "bilingual_issues": [],
+        "concept_id": "CTI-C0441",
+        "records": {
+          "en-US": {
+            "AA": [
+              "Detect, investigate and respond day to day.",
+              "CONTEXT: Focus on traffic, network indicators and packet analysis."
+            ],
+            "AB": [
+              "The expression must support the granularity of packet analysis and indicators, not just a high-level view."
+            ],
+            "S": [
+              "Barrier",
+              "filters",
+              "network",
+              "traffic",
+              "according",
+              "rules",
+              "blocking",
+              "unwanted",
+              "connections"
+            ],
+            "T": [
+              "Barrier that filters",
+              "network traffic",
+              "according to rules",
+              "blocking unwanted connections"
+            ],
+            "U": [
+              "Barrier that filters network traffic according to rules, blocking unwanted connections.",
+              "CONTEXT: The term arrives already translated into business risk; no need to master the technical mechanics."
+            ],
+            "V": [
+              "Do not conflate the concept representation with the requirement to master the technique; the focus is business risk."
+            ],
+            "W": [
+              "Recognize the term 'wall of fire' and know whom to call when the topic comes up.",
+              "CONTEXT: Focus on the impact of network failures on operations."
+            ],
+            "X": [
+              "The expression must maintain the relationship of recognition and escalation, without assuming technical configuration responsibility."
+            ],
+            "Y": [
+              "Design defences, configure controls and adjust policies against current TTPs.",
+              "CONTEXT: Focus on segmentation, filtering and network design."
+            ],
+            "Z": [
+              "The representation must reflect the capability to design and adjust policies, not just basic filtering."
+            ],
+            "pending": []
+          },
+          "pt-BR": {
+            "AA": [
+              "Detectar, investigar e responder no dia a dia.",
+              "CONTEXTO: Foco em tráfego, indicadores de rede e análise de pacotes."
+            ],
+            "AB": [
+              "A expressão deve suportar a granularidade de análise de pacotes e indicadores, não apenas a visão de alto nível."
+            ],
+            "S": [
+              "Barreira",
+              "filtra",
+              "tráfego",
+              "rede",
+              "conforme",
+              "regras",
+              "bloqueando",
+              "conexões",
+              "indesejadas"
+            ],
+            "T": [
+              "Barreira que filtra",
+              "tráfego de rede",
+              "conforme regras",
+              "bloqueando conexões indesejadas"
+            ],
+            "U": [
+              "Barreira que filtra o tráfego de rede conforme regras, bloqueando conexões indesejadas.",
+              "CONTEXTO: O termo chega já traduzido em risco de negócio; não é necessário dominar a mecânica técnica."
+            ],
+            "V": [
+              "Não confundir a representação do conceito com a necessidade de dominar a técnica; o foco é o risco de negócio."
+            ],
+            "W": [
+              "Reconhecer o termo 'muro de fogo' e saber quem acionar quando o tema surgir.",
+              "CONTEXTO: Foco no impacto de falhas de rede na operação."
+            ],
+            "X": [
+              "A expressão deve manter a relação de reconhecimento e acionamento, sem assumir responsabilidade técnica de configuração."
+            ],
+            "Y": [
+              "Desenhar defesas, configurar controles e ajustar políticas frente às TTPs atuais.",
+              "CONTEXTO: Foco em segmentação, filtragem e desenho da rede."
+            ],
+            "Z": [
+              "A representação deve refletir a capacidade de design e ajuste de políticas, não apenas a filtragem básica."
+            ],
+            "pending": []
+          }
+        }
+      },
+      "evidence": {
+        "candidate.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0441/20261205T021159365861Z/candidate.json",
+          "sha256": "ad2883300353b390f751f0adbab0916cc6caf23c94f42aa89e9073e42bdf4deb"
+        },
+        "raw_response.txt": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0441/20261205T021159365861Z/raw_response.txt",
+          "sha256": "9e2e4cc111a4319f6eaaf76584195ddcc3152a3b8d1b2b078cd5189f2247f9f9"
+        },
+        "request.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0441/20261205T021159365861Z/request.json",
+          "sha256": "264d877df6b5b867741e39d80de459fd8456fbe1ef6c2d4d070b2f2bafdef0d8"
+        },
+        "result.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0441/20261205T021159365861Z/result.json",
+          "sha256": "02df2dd82d8fde29ab9b42dd1b9976f965aa9dd49f3176d32de182fe0ff63350"
+        }
+      },
+      "status": "experimental_only_not_semantically_certified"
+    },
+    "CTI-C0707": {
+      "candidate": {
+        "bilingual_issues": [],
+        "concept_id": "CTI-C0707",
+        "records": {
+          "en-US": {
+            "AA": [
+              "Port as a traffic indicator and target for packet analysis.",
+              "CONTEXT: Focus on detecting, investigating, and responding day-to-day, analyzing network indicators."
+            ],
+            "AB": [
+              "Expression must allow correlation with traffic and packet analysis.",
+              "Do not simplify the port to a mere label, as it is central to technical investigation."
+            ],
+            "S": [
+              "Number",
+              "identifies",
+              "service",
+              "specific",
+              "device",
+              "443",
+              "HTTPS"
+            ],
+            "T": [
+              "Number that identifies",
+              "specific service",
+              "on a device",
+              "such as 443",
+              "for HTTPS"
+            ],
+            "U": [
+              "Numeric service identifier",
+              "CONTEXT: The term arrives already translated into business risk; no need to master the technical mechanics."
+            ],
+            "V": [
+              "Do not conflate the port with the service itself; it is the numeric identifier.",
+              "Avoid assuming technical knowledge is required to understand the business risk."
+            ],
+            "W": [
+              "Recognition of 'service door' as a trigger for escalation.",
+              "CONTEXT: Focus on the impact of network failures on operations, not configuration."
+            ],
+            "X": [
+              "Limit explanation to recognizing the term and knowing whom to call.",
+              "Do not detail filtering mechanisms or segmentation at this level."
+            ],
+            "Y": [
+              "Port as an element for designing defences and configuring controls.",
+              "CONTEXT: Use to adjust policies against current TTPs, focusing on segmentation and filtering."
+            ],
+            "Z": [
+              "Representation must reflect the ability to configure controls and design networks.",
+              "Avoid generalizations that ignore the need for specific policy adjustments."
+            ],
+            "pending": []
+          },
+          "pt-BR": {
+            "AA": [
+              "Porta como indicador de tráfego e alvo de análise de pacotes.",
+              "CONTEXTO: Foco em detectar, investigar e responder no dia a dia, analisando indicadores de rede."
+            ],
+            "AB": [
+              "A expressão deve permitir a correlação com tráfego e análise de pacotes.",
+              "Não simplificar a porta a um mero rótulo, pois ela é central para a investigação técnica."
+            ],
+            "S": [
+              "Número",
+              "identifica",
+              "serviço",
+              "específico",
+              "dispositivo",
+              "443",
+              "HTTPS"
+            ],
+            "T": [
+              "Número que identifica",
+              "serviço específico",
+              "em um dispositivo",
+              "como a 443",
+              "para HTTPS"
+            ],
+            "U": [
+              "Identificador numérico de serviço",
+              "CONTEXTO: O termo chega já traduzido em risco de negócio, sem necessidade de dominar a mecânica técnica."
+            ],
+            "V": [
+              "Não confundir a porta com o serviço em si; é o identificador numérico.",
+              "Evitar assumir que o conhecimento técnico é necessário para a compreensão do risco de negócio."
+            ],
+            "W": [
+              "Reconhecimento de 'porta do serviço' como ponto de contato para escalonamento.",
+              "CONTEXTO: Foco no impacto de falhas de rede na operação, não na configuração."
+            ],
+            "X": [
+              "Limitar a explicação ao reconhecimento do termo e do caminho de acionamento.",
+              "Não detalhar mecanismos de filtragem ou segmentação neste nível."
+            ],
+            "Y": [
+              "Porta como elemento de desenho de defesas e configuração de controles.",
+              "CONTEXTO: Usar para ajustar políticas frente às TTPs atuais, focando em segmentação e filtragem."
+            ],
+            "Z": [
+              "A representação deve refletir a capacidade de configurar controles e desenhar redes.",
+              "Evitar generalizações que ignorem a necessidade de ajuste de políticas específicas."
+            ],
+            "pending": []
+          }
+        }
+      },
+      "evidence": {
+        "candidate.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0707/20261205T021221929496Z/candidate.json",
+          "sha256": "d308601362fa855eecb291d627d4943f32ebb6917e5012f896ec8854740747c1"
+        },
+        "raw_response.txt": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0707/20261205T021221929496Z/raw_response.txt",
+          "sha256": "92e3bd7003c927673e9e9ab7bf8dc447530eda031e423afcd83832a8baf40e8e"
+        },
+        "request.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0707/20261205T021221929496Z/request.json",
+          "sha256": "4d9089e984c932a8e908922e51d9fd1c2dc67aa103f28f9fb0b4cf7365710ff7"
+        },
+        "result.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0707/20261205T021221929496Z/result.json",
+          "sha256": "b1ba1e264da91ae91d8e08b03d342ada3af8830d9fa3837326faca6a7bbadc9f"
+        }
+      },
+      "status": "experimental_only_not_semantically_certified"
+    },
+    "CTI-C0753": {
+      "candidate": {
+        "bilingual_issues": [],
+        "concept_id": "CTI-C0753",
+        "records": {
+          "en-US": {
+            "AA": [
+              "Proxy for detection, investigation, and response",
+              "CONTEXT: Focus on traffic, network indicators, and packet analysis for day-to-day operations."
+            ],
+            "AB": [
+              "The expression must preserve the nuance of continuous 'detection, investigation, and response', not just the existence of the server."
+            ],
+            "S": [
+              "Server",
+              "relays",
+              "connections",
+              "users",
+              "internet",
+              "filter",
+              "log",
+              "traffic"
+            ],
+            "T": [
+              "Server that relays connections",
+              "between users and the internet",
+              "may filter and log traffic"
+            ],
+            "U": [
+              "Network intermediary",
+              "CONTEXT: The concept arrives already translated into business risk; no need to master the technical term."
+            ],
+            "V": [
+              "Do not conflate the technical role of relaying connections with the business risk assessment, which is the primary focus."
+            ],
+            "W": [
+              "Recognize the intermediary role",
+              "CONTEXT: Know whom to call when the topic arises, focusing on the impact of network failures on operations."
+            ],
+            "X": [
+              "Limit the scope to recognizing the concept and understanding operational impact of failures, avoiding deep technical configuration details."
+            ],
+            "Y": [
+              "Proxy for defense design and control configuration",
+              "CONTEXT: Focus on segmentation, filtering, and network design to adjust policies against current TTPs."
+            ],
+            "Z": [
+              "The representation must reflect the capability to design defenses and adjust policies, not just the static definition of the server."
+            ],
+            "pending": []
+          },
+          "pt-BR": {
+            "AA": [
+              "Proxy para detecção, investigação e resposta",
+              "CONTEXTO: Foco em tráfego, indicadores de rede e análise de pacotes para atuação no dia a dia."
+            ],
+            "AB": [
+              "A expressão deve manter a nuance de 'detecção, investigação e resposta' contínua, não apenas a existência do servidor."
+            ],
+            "S": [
+              "Servidor",
+              "conexões",
+              "usuários",
+              "internet",
+              "filtrar",
+              "registrar",
+              "tráfego"
+            ],
+            "T": [
+              "Servidor que repassa conexões",
+              "entre usuários e a internet",
+              "podendo filtrar e registrar o tráfego"
+            ],
+            "U": [
+              "Intermediário de rede",
+              "CONTEXTO: O termo chega já traduzido em risco de negócio, sem necessidade de domínio técnico profundo."
+            ],
+            "V": [
+              "Não confundir a função de intermediação com a responsabilidade de gestão de risco de negócio, que é o foco da comunicação."
+            ],
+            "W": [
+              "Reconhecer o papel de intermediário",
+              "CONTEXTO: Saber quem acionar quando o tema surgir, focando no impacto de falhas de rede na operação."
+            ],
+            "X": [
+              "Limitar a análise ao reconhecimento do conceito e ao impacto operacional das falhas, evitando detalhes técnicos de configuração."
+            ],
+            "Y": [
+              "Proxy para desenho de defesas e configuração de controles",
+              "CONTEXTO: Foco em segmentação, filtragem e desenho da rede para ajustar políticas frente às TTPs atuais."
+            ],
+            "Z": [
+              "A representação deve refletir a capacidade de desenhar defesas e ajustar políticas, não apenas a definição estática do servidor."
+            ],
+            "pending": []
+          }
+        }
+      },
+      "evidence": {
+        "candidate.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0753/20261205T021248676809Z/candidate.json",
+          "sha256": "da7d4866ba9ff946113d7ce92914631cf0ca839cfbbc658f3344d2821dc54e1e"
+        },
+        "raw_response.txt": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0753/20261205T021248676809Z/raw_response.txt",
+          "sha256": "3f68bf13b1e719a92ce7a575074e974f4d5f5fea30fe8d7edb0d05f2d065d33b"
+        },
+        "request.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0753/20261205T021248676809Z/request.json",
+          "sha256": "3ae29feb27dc4549b3407c1eabecc309b7a6db1d5a559786989457cb08ac41e4"
+        },
+        "result.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0753/20261205T021248676809Z/result.json",
+          "sha256": "d8ec77ae11b53abcd13b2b1117b737dd2a042e7ef379f0e6567e783aeb1a97be"
+        }
+      },
+      "status": "experimental_only_not_semantically_certified"
+    },
+    "CTI-C0755": {
+      "candidate": {
+        "bilingual_issues": [],
+        "concept_id": "CTI-C0755",
+        "records": {
+          "en-US": {
+            "AA": [
+              "Reverse proxy",
+              "CONTEXT: Mastered in detail to detect, investigate and respond day to day, focusing on traffic, network indicators and packet analysis."
+            ],
+            "AB": [
+              "The expression must allow for traffic and packet analysis, not just component identification."
+            ],
+            "S": [
+              "Server",
+              "receives",
+              "requests",
+              "internet",
+              "forwards",
+              "internal",
+              "servers",
+              "protecting",
+              "spreading",
+              "load"
+            ],
+            "T": [
+              "receives requests from the internet",
+              "forwards them to internal servers",
+              "protecting them and spreading load"
+            ],
+            "U": [
+              "Server doorman",
+              "CONTEXT: The term arrives already translated into business risk; no need to master the technical details."
+            ],
+            "V": [
+              "Do not conflate the protection function with internal data processing.",
+              "Avoid assuming the term implies knowledge of network configuration."
+            ],
+            "W": [
+              "Recognize the term 'server doorman' to identify the point of contact.",
+              "CONTEXT: Know whom to call when the topic comes up, focusing on the impact of network failures on operations."
+            ],
+            "X": [
+              "Do not attribute the responsibility of resolving network failures to the term, only recognize it as a trigger for escalation."
+            ],
+            "Y": [
+              "Reverse proxy",
+              "CONTEXT: Used to design defences, configure controls and adjust policies against current TTPs, focusing on segmentation, filtering and network design."
+            ],
+            "Z": [
+              "The representation must reflect the ability to configure controls and adjust policies, not just the forwarding function."
+            ],
+            "pending": []
+          },
+          "pt-BR": {
+            "AA": [
+              "Proxy reverso",
+              "CONTEXTO: Dominado no detalhe para detectar, investigar e responder no dia a dia, com foco em tráfego, indicadores de rede e análise de pacotes."
+            ],
+            "AB": [
+              "A expressão deve permitir a análise de tráfego e pacotes, não apenas a identificação do componente."
+            ],
+            "S": [
+              "Servidor",
+              "recebe",
+              "pedidos",
+              "internet",
+              "encaminha",
+              "servidores",
+              "internos",
+              "protegendo",
+              "distribuindo",
+              "carga"
+            ],
+            "T": [
+              "recebe pedidos da internet",
+              "encaminha aos servidores internos",
+              "protegendo e distribuindo carga"
+            ],
+            "U": [
+              "Porteiro do servidor",
+              "CONTEXTO: O termo é recebido já traduzido em risco de negócio, sem necessidade de domínio técnico profundo."
+            ],
+            "V": [
+              "Não confundir a função de proteção com a de processamento de dados internos.",
+              "Evitar assumir que o termo implica conhecimento de configuração de rede."
+            ],
+            "W": [
+              "Reconhecer o termo 'porteiro do servidor' para identificar o ponto de contato.",
+              "CONTEXTO: Saber quem acionar quando o tema surgir, focando no impacto de falhas de rede na operação."
+            ],
+            "X": [
+              "Não atribuir ao termo a responsabilidade de resolver falhas de rede, apenas reconhecê-lo como gatilho para acionamento."
+            ],
+            "Y": [
+              "Proxy reverso",
+              "CONTEXTO: Usado para desenhar defesas, configurar controles e ajustar políticas frente às TTPs atuais, com foco em segmentação, filtragem e desenho da rede."
+            ],
+            "Z": [
+              "A representação deve refletir a capacidade de configurar controles e ajustar políticas, não apenas a função de encaminhamento."
+            ],
+            "pending": []
+          }
+        }
+      },
+      "evidence": {
+        "candidate.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0755/20261205T021539860526Z/candidate.json",
+          "sha256": "937fc74f51b21723ec87740e4db7057749c69c9661830c575ecb9ce34deccb21"
+        },
+        "raw_response.txt": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0755/20261205T021539860526Z/raw_response.txt",
+          "sha256": "f9b9bf07587f5636584f9c384f6439667095f5bc12b10c7bbe42e5368868e9d5"
+        },
+        "request.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0755/20261205T021539860526Z/request.json",
+          "sha256": "871f7fabddb558740c2c5ac0193342a5e39a395719e7e1dbd4943337f795bccf"
+        },
+        "result.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0755/20261205T021539860526Z/result.json",
+          "sha256": "75eeffdc5658fed11ec7b692b74063215d7bdd51f17081ebaa473b62ec77b3ba"
+        }
+      },
+      "status": "experimental_only_not_semantically_certified"
+    },
+    "CTI-C0918": {
+      "candidate": {
+        "bilingual_issues": [],
+        "concept_id": "CTI-C0918",
+        "records": {
+          "en-US": {
+            "AA": [
+              "Master TCP in detail to detect, investigate and respond.",
+              "CONTEXT: Focus on traffic, network indicators and packet analysis."
+            ],
+            "AB": [
+              "Analysis must consider specific traffic and network indicators of the protocol."
+            ],
+            "S": [
+              "Transport",
+              "protocol",
+              "guarantees",
+              "ordered",
+              "reliable",
+              "delivery",
+              "data"
+            ],
+            "T": [
+              "Transport protocol",
+              "ordered, reliable delivery",
+              "ordered, reliable delivery of data"
+            ],
+            "U": [
+              "Guaranteed delivery",
+              "CONTEXT: The concept arrives already translated into business risk; no need to master the technical details."
+            ],
+            "V": [
+              "No need to detail the guarantee mechanisms; focus is on business impact."
+            ],
+            "W": [
+              "Recognize the term 'guaranteed delivery' and know whom to call.",
+              "CONTEXT: Focus on the impact of network failures on operations."
+            ],
+            "X": [
+              "Limit to recognizing the term and identifying the contact; do not assume responsibility for technical analysis."
+            ],
+            "Y": [
+              "Master TCP to design defences, configure controls and adjust policies.",
+              "CONTEXT: Focus on segmentation, filtering and network design."
+            ],
+            "Z": [
+              "Actions must be based on technical mastery of TCP to address current TTPs."
+            ],
+            "pending": []
+          },
+          "pt-BR": {
+            "AA": [
+              "Dominar o TCP no detalhe para detectar, investigar e responder.",
+              "CONTEXTO: Foco em tráfego, indicadores de rede e análise de pacotes."
+            ],
+            "AB": [
+              "A análise deve considerar o tráfego e os indicadores de rede específicos do protocolo."
+            ],
+            "S": [
+              "Protocolo",
+              "transporte",
+              "garante",
+              "entrega",
+              "ordenada",
+              "confiável",
+              "dados"
+            ],
+            "T": [
+              "Protocolo de transporte",
+              "entrega ordenada",
+              "entrega ordenada e confiável",
+              "entrega ordenada e confiável dos dados"
+            ],
+            "U": [
+              "Entrega garantida",
+              "CONTEXTO: O conceito chega já traduzido em risco de negócio, sem necessidade de dominar os detalhes técnicos."
+            ],
+            "V": [
+              "Não é necessário detalhar os mecanismos de garantia; o foco é o impacto no negócio."
+            ],
+            "W": [
+              "Reconhecer o termo 'entrega garantida' e saber a quem acionar.",
+              "CONTEXTO: Foco no impacto de falhas de rede na operação."
+            ],
+            "X": [
+              "Limitar-se ao reconhecimento do termo e à identificação do contato; não assumir responsabilidade pela análise técnica."
+            ],
+            "Y": [
+              "Dominar o TCP para desenhar defesas, configurar controles e ajustar políticas.",
+              "CONTEXTO: Foco em segmentação, filtragem e desenho da rede."
+            ],
+            "Z": [
+              "As ações devem ser baseadas no domínio técnico do TCP para enfrentar TTPs atuais."
+            ],
+            "pending": []
+          }
+        }
+      },
+      "evidence": {
+        "candidate.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0918/20261205T021613725391Z/candidate.json",
+          "sha256": "1e1f0db36b7edc206e250c075365364038e82a21deb3b1b9c37fe31bc09a8e91"
+        },
+        "raw_response.txt": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0918/20261205T021613725391Z/raw_response.txt",
+          "sha256": "dce1d7c652f6f61792fbae7bcf4f294ddb1a77d81fd882b821e652dd6c2a81ff"
+        },
+        "request.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0918/20261205T021613725391Z/request.json",
+          "sha256": "afd218cef28f6f97d50bee62ce7f82dc8784fcfb1a85cb68ed78514ad0b152b5"
+        },
+        "result.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C0918/20261205T021613725391Z/result.json",
+          "sha256": "58423a76893a9550b66d688131162144df1426a198bcedfd911a2a7e2b49e519"
+        }
+      },
+      "status": "experimental_only_not_semantically_certified"
+    },
+    "CTI-C1007": {
+      "candidate": {
+        "bilingual_issues": [],
+        "concept_id": "CTI-C1007",
+        "records": {
+          "en-US": {
+            "AA": [
+              "WAF for day-to-day detection, investigation, and response.",
+              "CONTEXT: Focus on traffic, network indicators, and packet analysis."
+            ],
+            "AB": [
+              "The definition mentions 'SQL injection' as an example, not the only threat covered.",
+              "The term 'specialized' limits the scope to web applications, excluding other attack vectors."
+            ],
+            "S": [
+              "Firewall",
+              "specialized",
+              "in",
+              "protecting",
+              "web",
+              "applications",
+              "against",
+              "attacks",
+              "such",
+              "as",
+              "SQL",
+              "injection"
+            ],
+            "T": [
+              "Firewall specialized",
+              "protecting web applications",
+              "against attacks",
+              "SQL injection"
+            ],
+            "U": [
+              "Web application protection",
+              "CONTEXT: The term arrives already translated into business risk; no need to master the mechanics."
+            ],
+            "V": [
+              "Not a synonym for a generic network firewall; it is specific to web applications.",
+              "The phrase 'site guard' is a metaphor, not the official technical name."
+            ],
+            "W": [
+              "Recognition of the term 'site guard' to know whom to call.",
+              "CONTEXT: Focus on the impact of network failures on operations, not WAF configuration."
+            ],
+            "X": [
+              "Do not confuse with the responsibility of configuring the device; the focus is recognition and escalation.",
+              "The term 'site guard' does not imply that the end-user manages the protection."
+            ],
+            "Y": [
+              "WAF to design defences and adjust policies against current TTPs.",
+              "CONTEXT: Focus on segmentation, filtering, and network design."
+            ],
+            "Z": [
+              "The mention of 'current TTPs' requires specific threat context, not just the static definition.",
+              "The term 'defences' here refers to application controls, not physical infrastructure."
+            ],
+            "pending": []
+          },
+          "pt-BR": {
+            "AA": [
+              "WAF para detecção, investigação e resposta diária.",
+              "CONTEXTO: Foco em tráfego, indicadores de rede e análise de pacotes."
+            ],
+            "AB": [
+              "A definição menciona 'injeção de SQL' como exemplo, não como a única ameaça coberta.",
+              "O termo 'especializado' delimita o escopo para aplicações web, excluindo outros vetores de ataque."
+            ],
+            "S": [
+              "Firewall",
+              "especializado",
+              "em",
+              "proteger",
+              "aplicações",
+              "web",
+              "contra",
+              "ataques",
+              "como",
+              "injeção",
+              "de",
+              "SQL"
+            ],
+            "T": [
+              "Firewall especializado",
+              "proteger aplicações web",
+              "contra ataques",
+              "injeção de SQL"
+            ],
+            "U": [
+              "Proteção de aplicações web",
+              "CONTEXTO: O termo chega já traduzido em risco de negócio, sem necessidade de dominar a mecânica técnica."
+            ],
+            "V": [
+              "Não é um sinônimo de firewall de rede genérico; é específico para aplicações web.",
+              "A expressão 'guarda do site' é uma metáfora, não o nome técnico oficial."
+            ],
+            "W": [
+              "Reconhecimento do termo 'guarda do site' para saber a quem acionar.",
+              "CONTEXTO: Foco no impacto de falhas de rede na operação, não na configuração do WAF."
+            ],
+            "X": [
+              "Não confundir com a responsabilidade de configurar o dispositivo; o foco é o reconhecimento e o encaminhamento.",
+              "O termo 'guarda do site' não implica que o usuário final gerencie a proteção."
+            ],
+            "Y": [
+              "WAF para desenhar defesas e ajustar políticas contra TTPs.",
+              "CONTEXTO: Foco em segmentação, filtragem e desenho da rede."
+            ],
+            "Z": [
+              "A menção a 'TTPs atuais' exige contexto de ameaça específica, não apenas a definição estática.",
+              "O termo 'defesas' aqui refere-se a controles de aplicação, não a infraestrutura física."
+            ],
+            "pending": []
+          }
+        }
+      },
+      "evidence": {
+        "candidate.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C1007/20261205T021634856109Z/candidate.json",
+          "sha256": "fe93d82c549c75037a2d2be5d7e5ef19064839e5fcfabaf9004be3d02df2314e"
+        },
+        "raw_response.txt": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C1007/20261205T021634856109Z/raw_response.txt",
+          "sha256": "ee0e7382d91abbccc2c6bbf3671e3e7c703c1f5b64ecc8acc1785a9527c408b3"
+        },
+        "request.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C1007/20261205T021634856109Z/request.json",
+          "sha256": "68641a24b42b6553a1f7df5114f572288f610c949ec715b76c7722074627cb33"
+        },
+        "result.json": {
+          "path": "07_Experimentos/V2-E006/attempts/qwen3.8_27b/CTI-C1007/20261205T021634856109Z/result.json",
+          "sha256": "0b7b0f67d36966ac7ee57c0a702815e8c3b8a8aa7c8b7e3fd70be5d17c6d8bfa"
+        }
+      },
+      "status": "experimental_only_not_semantically_certified"
+    }
+  },
+  "experiment": "V2-E008",
+  "field_mapping": {
+    "operational": {
+      "constraints": "X",
+      "expressions": "W",
+      "guidance": "O"
+    },
+    "strategic": {
+      "constraints": "V",
+      "expressions": "U",
+      "guidance": "N"
+    },
+    "tactical": {
+      "constraints": "Z",
+      "expressions": "Y",
+      "guidance": "P"
+    },
+    "technical": {
+      "constraints": "AB",
+      "expressions": "AA",
+      "guidance": "Q"
+    }
+  },
+  "kind": "experimental_complementary_knowledge",
+  "model": {
+    "qwen3.8:27b": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813"
+  },
+  "review_experiment": "V2-E007",
+  "schema_version": "2.0",
+  "source_backup_sha256": "7f9d52f0fa1619ebb3b4d6987e8eb8d3ebffcb99dbf5e154ccc81c9a102114db",
+  "source_experiment": "V2-E006",
+  "usage_rules": {
+    "authority": "Original definition and full individual guidance prevail. Original CTI communication governs event facts.",
+    "constraints": "Proposed interpretation boundaries, not new facts or universal rules.",
+    "evaluation": "Controlled proof of concept only; compare with and without this layer.",
+    "expressions": "Contextual candidates, never unconditional replacements or incident facts. CONTEXTO/CONTEXT prefixes mark explicit cues; other items are not necessarily equivalents.",
+    "missing": "No enrichment for unlisted IDs. Do not infer or fill automatically."
+  }
+}

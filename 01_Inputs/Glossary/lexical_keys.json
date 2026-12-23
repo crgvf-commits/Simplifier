@@ -1,0 +1,168 @@
+{
+  "pt-BR": {
+    "base legal do legítimo interesse no gdpr": {
+      "concept_id": "CTI-C0534",
+      "key_id": "CTI-C0534:pt-BR:0001",
+      "key": "base legal do legítimo interesse no GDPR",
+      "channel": "r2_expression"
+    },
+    "norma de requisitos para sgsi": {
+      "concept_id": "CTI-C0544",
+      "key_id": "CTI-C0544:pt-BR:0001",
+      "key": "norma de requisitos para SGSI",
+      "channel": "r2_expression"
+    },
+    "padrão internacional de gestão de segurança da informação": {
+      "concept_id": "CTI-C0544",
+      "key_id": "CTI-C0544:pt-BR:0002",
+      "key": "padrão internacional de gestão de segurança da informação",
+      "channel": "r2_expression"
+    },
+    "norma de gestão de riscos de segurança da informação": {
+      "concept_id": "CTI-C0546",
+      "key_id": "CTI-C0546:pt-BR:0001",
+      "key": "norma de gestão de riscos de segurança da informação",
+      "channel": "r2_expression"
+    },
+    "fraqueza explorável": {
+      "concept_id": "CTI-C1005",
+      "key_id": "CTI-C1005:pt-BR:0001",
+      "key": "fraqueza explorável",
+      "channel": "r2_expression"
+    },
+    "autenticar": {
+      "concept_id": "CTI-C0092",
+      "key_id": "CTI-C0092:R3:pt-BR:0001",
+      "key": "autenticar",
+      "channel": "r3_lexical",
+      "relation": "inflection"
+    },
+    "autenticacao": {
+      "concept_id": "CTI-C0092",
+      "key_id": "CTI-C0092:R3:pt-BR:0002",
+      "key": "autenticacao",
+      "channel": "r3_lexical",
+      "relation": "orthographic_variant"
+    },
+    "vulnerabilidades": {
+      "concept_id": "CTI-C1005",
+      "key_id": "CTI-C1005:R3:pt-BR:0001",
+      "key": "vulnerabilidades",
+      "channel": "r3_lexical",
+      "relation": "inflection"
+    },
+    "autenticada": {
+      "concept_id": "CTI-C0092",
+      "key_id": "CTI-C0092:R4:pt-BR:0002",
+      "key": "autenticada",
+      "channel": "r4_lexical",
+      "relation": "inflection",
+      "category": "grammatical_inflections_and_participles"
+    },
+    "autenticado": {
+      "concept_id": "CTI-C0092",
+      "key_id": "CTI-C0092:R4:pt-BR:0003",
+      "key": "autenticado",
+      "channel": "r4_lexical",
+      "relation": "inflection",
+      "category": "grammatical_inflections_and_participles"
+    },
+    "vulnerável": {
+      "concept_id": "CTI-C1005",
+      "key_id": "CTI-C1005:R4:pt-BR:0001",
+      "key": "vulnerável",
+      "channel": "r4_lexical",
+      "relation": "derivation",
+      "category": "adjectives"
+    }
+  },
+  "en-US": {
+    "legitimate interests legal basis under gdpr": {
+      "concept_id": "CTI-C0534",
+      "key_id": "CTI-C0534:en-US:0001",
+      "key": "legitimate interests legal basis under GDPR",
+      "channel": "r2_expression"
+    },
+    "international standard for isms requirements": {
+      "concept_id": "CTI-C0544",
+      "key_id": "CTI-C0544:en-US:0001",
+      "key": "international standard for ISMS requirements",
+      "channel": "r2_expression"
+    },
+    "requirements standard for information security management": {
+      "concept_id": "CTI-C0544",
+      "key_id": "CTI-C0544:en-US:0002",
+      "key": "requirements standard for information security management",
+      "channel": "r2_expression"
+    },
+    "international standard for information security risk management": {
+      "concept_id": "CTI-C0546",
+      "key_id": "CTI-C0546:en-US:0001",
+      "key": "international standard for information security risk management",
+      "channel": "r2_expression"
+    },
+    "global standard for managing information security risks": {
+      "concept_id": "CTI-C0546",
+      "key_id": "CTI-C0546:en-US:0002",
+      "key": "global standard for managing information security risks",
+      "channel": "r2_expression"
+    },
+    "verifying attribute correctness and identity linkage": {
+      "concept_id": "CTI-C0975",
+      "key_id": "CTI-C0975:en-US:0003",
+      "key": "Verifying attribute correctness and identity linkage",
+      "channel": "r2_expression"
+    },
+    "exploitable weakness": {
+      "concept_id": "CTI-C1005",
+      "key_id": "CTI-C1005:en-US:0001",
+      "key": "exploitable weakness",
+      "channel": "r2_expression"
+    },
+    "authenticate": {
+      "concept_id": "CTI-C0092",
+      "key_id": "CTI-C0092:R3:en-US:0001",
+      "key": "authenticate",
+      "channel": "r3_lexical",
+      "relation": "inflection"
+    },
+    "authenticated": {
+      "concept_id": "CTI-C0092",
+      "key_id": "CTI-C0092:R3:en-US:0002",
+      "key": "authenticated",
+      "channel": "r3_lexical",
+      "relation": "inflection"
+    },
+    "vulnerabilities": {
+      "concept_id": "CTI-C1005",
+      "key_id": "CTI-C1005:R3:en-US:0001",
+      "key": "vulnerabilities",
+      "channel": "r3_lexical",
+      "relation": "inflection"
+    },
+    "authenticating": {
+      "concept_id": "CTI-C0092",
+      "key_id": "CTI-C0092:R4:en-US:0002",
+      "key": "authenticating",
+      "channel": "r4_lexical",
+      "relation": "inflection",
+      "category": "grammatical_inflections_and_participles"
+    },
+    "unauthenticated": {
+      "concept_id": "CTI-C0092",
+      "key_id": "CTI-C0092:R4:en-US:0003",
+      "key": "unauthenticated",
+      "channel": "r4_lexical",
+      "relation": "negative_form",
+      "category": "negative_or_absence_forms"
+    },
+    "vulnerable": {
+      "concept_id": "CTI-C1005",
+      "key_id": "CTI-C1005:R4:en-US:0002",
+      "key": "vulnerable",
+      "channel": "r4_lexical",
+      "relation": "derivation",
+      "category": "adjectives"
+    }
+  }
+}
